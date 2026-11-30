@@ -1,11 +1,11 @@
 {
-  "version": "15.0.8",
-  "notes": "# Vapor Game Launcher 15.0.8\r\n\r\n- Home com prévia do catálogo, painel do jogo em destaque e ação Jogar.\r\n- Abertura com transição direta para a animação do Vapor.\r\n- Busca automática de capas nos Clássicos e verificação das fontes da página.\r\n- Checkout de assinaturas Pix e correção da apresentação do status de administrador.",
-  "pub_date": "2026-11-29T14:28:36.970Z",
+  "version": "15.0.9",
+  "notes": "# Vapor Game Launcher 15.0.9\r\n\r\n- Corrige a abertura quando a comunicação inicial com o licenciamento falha. O launcher exige confirmação da licença antes de liberar o acesso.",
+  "pub_date": "2026-11-30T01:07:46.429Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjU4U0lFbm1IQlpDWTZtbllWb1l1WHMySUlNY1FjcVBnSUJ5ZUlCMHUwZ25RMW9vTzBvZmdtTitWbEtlZzJ5TkZQT0xWUXVtcXo1U2FnQjNaTzhPNmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYyNTE1CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjE1LjAuOApRL3VVUDZkbXlDWE84WXJUNEw1RWNDaUxjLzVDdk5JTTFDOXpibU5XK1hReTQya3pUUFh5NFVsOHBZWFJmTU13MlNvaVU5VFN6ejk2RlpLNGFBeFZBQT09Cg==",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.8/Vapor.Game.Launcher_15.0.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YndQNHVqUjRVTWVIZE5VL1hpOWdNQmM2U2EvK1hsKzQ2M0RqNUI5Y1d1bDlRM3FOQUs4MzFQTzZmdlFRSklCQ3ZVaFhnU1pqaHE1MVRoZ2p4U2VOdXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAwODU3CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjE1LjAuOQpPa09FL0VtNDlLZ3U0cFJic1EvUC9aOEQ4UFYwWGl5M0pZM0txZ3ViRkdCUnF0dkZrMXJjRUczek5yN2l4TDdFLys5OGY0UUI2bXBKQ3FsZFVaempCUT09Cg==",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.9/Vapor.Game.Launcher_15.0.9_x64-setup.exe"
     }
   }
 }
