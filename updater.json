@@ -1,11 +1,11 @@
 {
-  "version": "15.0.14",
-  "notes": "## Vapor Game Launcher 15.0.14\r\n\r\n- Corrigido o acesso aos arquivos públicos do catálogo de Clássicos e ao pacote de motores.\r\n- Removidos links de coleções privadas. Títulos sem fonte aparecem como indisponíveis.\r\n- Durante o teste gratuito, os Ports Nativos ficam disponíveis para jogar.",
-  "pub_date": "2026-11-30T10:44:41.899Z",
+  "version": "15.0.15",
+  "notes": "## Vapor Game Launcher 15.0.15\r\n\r\n- O catálogo de Clássicos mostra primeiro os jogos com fonte de download disponível.\r\n- Títulos sem fonte aparecem no fim da lista. Jogos já instalados continuam jogáveis.",
+  "pub_date": "2026-11-30T11:10:20.253Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YnpoZHZrRGlFVXRZdlJlTlgzTmdubFFObjhQd1pxTERhSlBNVllaTlBuQkhqOGZDMEhtTFVyY1QrZnhDS3g1ZWNPd3VLSnBqV0pBeGZoZGFxU3RWNUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM1NDczCWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjE0ClVRM2c3aXA3SzNrU0ZBS1l4Q3JJREZvTFF4cHE4Z3FMM2RQamtjU2hTRS9HSzhXZjYybUZTVzI2ZnRkOFI4YUFQMkpkU3pHVHdxNXd6WllrdktEcEJ3PT0K",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.14/Vapor.Game.Launcher_15.0.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2Ynp4ajR5UTB5alZwNzZ1bkNoazNUeG5LVThjNStpQzJGMXNUTlZlUTcvOXZURjFKUUFLSjZXQzVBRXJpaWIyTFBFQ3l6azdQK2JGVDhpRU1ITmNBbkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM3MDEyCWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjE1CjZ2YnpmdWs4WHVyQzNFRUVwMjkxYnAxWWx4ZVZQQjM1STQ5VXZ1REF4SHhlU2kySURtbXFBbVZ2SHVKeUUydzZNL2VEMS9zbHpTU3FWYWlJQXR2SEF3PT0K",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.15/Vapor.Game.Launcher_15.0.15_x64-setup.exe"
     }
   }
 }
