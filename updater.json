@@ -1,11 +1,11 @@
 {
-  "version": "15.0.10",
-  "notes": "# Vapor Game Launcher 15.0.10\r\n\r\n- Downloads via torrent voltam ao catálogo principal. O botão Baixar tenta as fontes diretas antes do torrent.\r\n- O motor Electron reconfirma falhas recuperáveis antes de passar para a próxima fonte disponível.\r\n- Acesso Vitalício por R$ 149,90 à vista. Assinaturas elegíveis ganham acesso vitalício depois de 12 mensalidades consecutivas pagas.\r\n\r\nA alteração de preço e o benefício da assinatura precisam da atualização do backend de licenciamento antes da publicação.",
-  "pub_date": "2026-11-30T02:06:38.580Z",
+  "version": "15.0.11",
+  "notes": "# Vapor Game Launcher 15.0.11\r\n\r\n- A tela de pagamento oferece Pix Automático por R$ 14,90 a cada 30 dias, Mensal avulso por R$ 19,90 e Vitalício por R$ 149,90.\r\n- A Home renova diariamente os destaques entre os primeiros 100 jogos com download da ordem padrão do catálogo.",
+  "pub_date": "2026-11-30T02:39:44.838Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjlaeTMvRTdvUVVJWi9nUDJ6Z0VnVjZIUGNIWUdMVVpxMjRzV3o2LzJHVkRhM3RHbnRWZjRkdDVteGRsdDZmaHlnaFVoYmdQTnIxWTc1eEhCTjBhRGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA0MzkxCWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjEwCkVQazNkekJUOHF4RG5KKzA3WWZyU1ZBZWE2U2QzMUQvL3ZCcjZzOHBDMDF4OTlCbjJrc3A1SE9YL2Y2RE9uN1E2eGp0T0dIWVRsU1RGZTdTZVFtNUNnPT0K",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.10/Vapor.Game.Launcher_15.0.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjQ5ZlFPZTI4Q2pERTU5TmhvOXpVZnpOS1V6SzJNWEQxNk5FeE9hRUVtRnllVHMrRjJTSDFVRGI0dTZXMkViZXBxTVVzOTNJNmpLRFBOeDZ6UUlrTGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA2Mzc2CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjExCjEwTzZuQVFBMmplK0Z6UTdJRjhHdFBuekZZcDRjNG9hNGN5SEFzZWVrbTloT2hOWEQzSFhaRjNGdXNaNXMva2xNUUhtd2p3YnZMYU1EalppL3VKckRnPT0K",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.11/Vapor.Game.Launcher_15.0.11_x64-setup.exe"
     }
   }
 }
