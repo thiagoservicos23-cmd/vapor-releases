@@ -1,11 +1,11 @@
 {
-  "version": "15.0.13",
-  "notes": "# Vapor Game Launcher 15.0.13\r\n\r\n- O motor de torrents inicia com a conexão local isolada. A fila do Vapor gerencia a retomada das tarefas.\r\n- As falhas de fonte ficam na Central de Notificações. Downloads exibe uma orientação quando não é possível concluir o download.\r\n- A transmissão e a exibição de avisos gerais foram retiradas do launcher.",
-  "pub_date": "2026-11-30T09:57:55.726Z",
+  "version": "15.0.14",
+  "notes": "## Vapor Game Launcher 15.0.14\r\n\r\n- Corrigido o acesso aos arquivos públicos do catálogo de Clássicos e ao pacote de motores.\r\n- Removidos links de coleções privadas. Títulos sem fonte aparecem como indisponíveis.\r\n- Durante o teste gratuito, os Ports Nativos ficam disponíveis para jogar.",
+  "pub_date": "2026-11-30T10:44:41.899Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjZORWhiMXh2bU4vWmZQSU5YVnNMSmFQaUJmMS9EME1tbmxJSmI3VTNnaVgwejM5Y3dBQy8vRm1BbG8xRzRUTEZpUzlvL0twY0srNGY2cXEyb0lCUndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMyNjY4CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjEzCmNyV0tPc2JrbUM5MkJvMmRqYkFVb3oxM2dYZkQrNTJHQUROdkNPVFhWUFhTc01yaWIxZWpYY1dMUEx6R1BtUGJ4MG9lVU5ETTd2SU1iZVF5MlN2UERRPT0K",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.13/Vapor.Game.Launcher_15.0.13_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YnpoZHZrRGlFVXRZdlJlTlgzTmdubFFObjhQd1pxTERhSlBNVllaTlBuQkhqOGZDMEhtTFVyY1QrZnhDS3g1ZWNPd3VLSnBqV0pBeGZoZGFxU3RWNUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM1NDczCWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjE0ClVRM2c3aXA3SzNrU0ZBS1l4Q3JJREZvTFF4cHE4Z3FMM2RQamtjU2hTRS9HSzhXZjYybUZTVzI2ZnRkOFI4YUFQMkpkU3pHVHdxNXd6WllrdktEcEJ3PT0K",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.14/Vapor.Game.Launcher_15.0.14_x64-setup.exe"
     }
   }
 }
