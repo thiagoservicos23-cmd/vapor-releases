@@ -1,11 +1,11 @@
 {
-  "version": "15.0.11",
-  "notes": "# Vapor Game Launcher 15.0.11\r\n\r\n- A tela de pagamento oferece Pix Automático por R$ 14,90 a cada 30 dias, Mensal avulso por R$ 19,90 e Vitalício por R$ 149,90.\r\n- A Home renova diariamente os destaques entre os primeiros 100 jogos com download da ordem padrão do catálogo.",
-  "pub_date": "2026-11-30T02:39:44.838Z",
+  "version": "15.0.12",
+  "notes": "# Vapor Game Launcher 15.0.12\r\n\r\n- Melhora a inicialização do motor de torrents e informa a causa quando ele não consegue iniciar.\r\n- Consulta os manifestos cadastrados em busca de links diretos atualizados para o mesmo jogo antes de usar o torrent.\r\n- Ajusta a detecção dos links públicos durante o carregamento de páginas de download.",
+  "pub_date": "2026-11-30T09:30:20.242Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjQ5ZlFPZTI4Q2pERTU5TmhvOXpVZnpOS1V6SzJNWEQxNk5FeE9hRUVtRnllVHMrRjJTSDFVRGI0dTZXMkViZXBxTVVzOTNJNmpLRFBOeDZ6UUlrTGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDA2Mzc2CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjExCjEwTzZuQVFBMmplK0Z6UTdJRjhHdFBuekZZcDRjNG9hNGN5SEFzZWVrbTloT2hOWEQzSFhaRjNGdXNaNXMva2xNUUhtd2p3YnZMYU1EalppL3VKckRnPT0K",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.11/Vapor.Game.Launcher_15.0.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjgyQkhXT2tTdWlBaVQxVFQ5VXd1eDhUckdMZkZkamhsS2g5dUJVb1NYenI1S29Sb1NnZ2M3SUFsZk1WdHFjdk9RNkpnZzVzeksxemI3VDJVSUN4Y3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDExNzI1CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjEyCkNjM2UzcE41a1dJNWIxMUdDQkFvSnM3MnlvaG1IOExoRS95V3J1c0IvOUN0U0JjSkJoMTAyZ21acWZtdkJwTldCV3FsMGYvRUk4cXgzanVsRTV3ckJnPT0K",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.12/Vapor.Game.Launcher_15.0.12_x64-setup.exe"
     }
   }
 }
