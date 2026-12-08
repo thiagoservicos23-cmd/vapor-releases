@@ -1,11 +1,11 @@
 {
-  "version": "15.0.15",
-  "notes": "## Vapor Game Launcher 15.0.15\r\n\r\n- O catálogo de Clássicos mostra primeiro os jogos com fonte de download disponível.\r\n- Títulos sem fonte aparecem no fim da lista. Jogos já instalados continuam jogáveis.",
-  "pub_date": "2026-11-30T11:10:20.253Z",
+  "version": "15.0.16",
+  "notes": "## Vapor Game Launcher 15.0.16\n\n- Voltaram as grades Em alta na Steam, Lançamentos e Em breve na tela inicial.\n- Streaming ganhou fontes PT-BR e recebeu o endereço atualizado do Iracemaflix.\n- Vapor TV permite escolher a fonte da grade e o sinal quando há mais de uma opção.",
+  "pub_date": "2026-12-08T03:40:33.765Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2Ynp4ajR5UTB5alZwNzZ1bkNoazNUeG5LVThjNStpQzJGMXNUTlZlUTcvOXZURjFKUUFLSjZXQzVBRXJpaWIyTFBFQ3l6azdQK2JGVDhpRU1ITmNBbkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM3MDEyCWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjE1CjZ2YnpmdWs4WHVyQzNFRUVwMjkxYnAxWWx4ZVZQQjM1STQ5VXZ1REF4SHhlU2kySURtbXFBbVZ2SHVKeUUydzZNL2VEMS9zbHpTU3FWYWlJQXR2SEF3PT0K",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.15/Vapor.Game.Launcher_15.0.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YngvRVpwY01RellrS0xRVjJaNWgyTEw1bFpyaGRCcGpzTWh3eVQvbWRtMnNGZXBSbDNmbzl6NVFMK2xwVUJRd250RHo4VXdIWmhnYnRMTzhucDNtSHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxMjI1CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjE2CmFFZlBWa25ZUFhIYktzcS9DbmJvNGVoMlpNdnV4Y1d0cE5selZVREl2L3Z5aXIySzJJUTJHNFEyTjBpdUtXWEFnanRxMTJjTE8wKytNVTZTV2ZXZURBPT0K",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.16/Vapor.Game.Launcher_15.0.16_x64-setup.exe"
     }
   }
 }
