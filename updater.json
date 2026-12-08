@@ -1,11 +1,11 @@
 {
-  "version": "15.0.17",
-  "notes": "## Vapor Game Launcher 15.0.17\r\n\r\n- Corrigida a reprodução MPEG-TS na Vapor TV.\r\n- ZinTV BR passa a ser a fonte inicial quando não existe uma escolha salva.\r\n- Páginas externas deixam de aparecer como sinais do canal.",
-  "pub_date": "2026-12-08T16:46:32.973Z",
+  "version": "15.0.18",
+  "notes": "# Vapor Game Launcher 15.0.18\n\n- Novo visual do Início, com trailers nos cards em foco e no fundo.\n- Central com navegação por controle, cartões e atalhos.\n- Vapor TV com prioridade para esportes e grade de canais integrada.\n- Botão Transmitir tela e guia de pareamento Apollo e Moonlight para TV e celular.",
+  "pub_date": "2026-12-08T22:30:32.075Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjNsdmtYcW9keDNkQnNXVVlza1R5d0hXMlJPUmJaM3VadkJqSmNQcEJhOE5TNjlURVZoUUoyRXJEUDh4OGlrRWg1VnUrNUE2Ulp5dGRya01oeGtNb1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ4Mzg0CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjE3Ckt4QUY1U3NSR2RJZlV3d1krdFZ4RkJSbVpiWDN0a1diNVF5RkxqYm9ZbjJpVW9lcjNocXpsd2dXUDg0MmUzZ2Q4eWpQc1NneEJQZ2x6QkRMSURqd0FRPT0K",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.17/Vapor.Game.Launcher_15.0.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2Yjc2NEhaelZkVE9ScjV0L050RXIyYmxQUEorUTFlSTlvYmV2T1F3QW1VOUhWM1RZaTVNTG1SZUswbHp5VkdKR1RtekpTYnhVK0hvWEpabENKWWhvdUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY5MDE1CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjE4CklCUlpIR2wxSmdoMGlEMGtQRjZWNjZlZndObG5ZcEtpZE9jc0d4Q2UxbkxNdUsyRnN4ZXF4TEZUN1pkbllzNjRTY2hqSWh5bFhOaFlITHB5KzdReERBPT0K",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.18/Vapor.Game.Launcher_15.0.18_x64-setup.exe"
     }
   }
 }
