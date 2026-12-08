@@ -1,11 +1,11 @@
 {
-  "version": "15.0.18",
-  "notes": "# Vapor Game Launcher 15.0.18\n\n- Novo visual do Início, com trailers nos cards em foco e no fundo.\n- Central com navegação por controle, cartões e atalhos.\n- Vapor TV com prioridade para esportes e grade de canais integrada.\n- Botão Transmitir tela e guia de pareamento Apollo e Moonlight para TV e celular.",
-  "pub_date": "2026-12-08T22:30:32.075Z",
+  "version": "15.0.19",
+  "notes": "# Vapor Game Launcher 15.0.19\n\n- Corrigido o erro ao abrir um card de jogo no Início.\n- Os cards de jogos não instalados e o botão Baixar abrem a ficha do Catálogo do Vapor. A ficha continua disponível quando a Steam está fora do ar.\n- Os nove atalhos do Início foram reunidos no botão Atalhos do Vapor.\n- Transmitir tela ganhou ícone e destaque visual, com acesso ao guia do Apollo e do Moonlight.",
+  "pub_date": "2026-12-08T23:37:03.840Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2Yjc2NEhaelZkVE9ScjV0L050RXIyYmxQUEorUTFlSTlvYmV2T1F3QW1VOUhWM1RZaTVNTG1SZUswbHp5VkdKR1RtekpTYnhVK0hvWEpabENKWWhvdUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzY5MDE1CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjE4CklCUlpIR2wxSmdoMGlEMGtQRjZWNjZlZndObG5ZcEtpZE9jc0d4Q2UxbkxNdUsyRnN4ZXF4TEZUN1pkbllzNjRTY2hqSWh5bFhOaFlITHB5KzdReERBPT0K",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.18/Vapor.Game.Launcher_15.0.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjNUd1YrRVlmdFlDQVVmS1pVR20yaHRkbGJ3bTl4RHV0RDFqakF2TGY4bDY1WFpLMlhKaHR5ZVNKeERYWjRFT29EZHNtNG5tZzVTUjBVQlpreVYrZmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzczMDAzCWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjE5CktFZTJWcVhZT1doelpJc083aUZ1bGx3RVRHK0JiS2RRbDdVaUtKeFVUZ0RkZkRMdlU3UFdSWkdKZXZkUEplOWROcHNpQ004Si85Zi8yQjJNamd2akJRPT0K",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.19/Vapor.Game.Launcher_15.0.19_x64-setup.exe"
     }
   }
 }
