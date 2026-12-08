@@ -1,11 +1,11 @@
 {
-  "version": "15.0.16",
-  "notes": "## Vapor Game Launcher 15.0.16\n\n- Voltaram as grades Em alta na Steam, Lançamentos e Em breve na tela inicial.\n- Streaming ganhou fontes PT-BR e recebeu o endereço atualizado do Iracemaflix.\n- Vapor TV permite escolher a fonte da grade e o sinal quando há mais de uma opção.",
-  "pub_date": "2026-12-08T03:40:33.765Z",
+  "version": "15.0.17",
+  "notes": "## Vapor Game Launcher 15.0.17\r\n\r\n- Corrigida a reprodução MPEG-TS na Vapor TV.\r\n- ZinTV BR passa a ser a fonte inicial quando não existe uma escolha salva.\r\n- Páginas externas deixam de aparecer como sinais do canal.",
+  "pub_date": "2026-12-08T16:46:32.973Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YngvRVpwY01RellrS0xRVjJaNWgyTEw1bFpyaGRCcGpzTWh3eVQvbWRtMnNGZXBSbDNmbzl6NVFMK2xwVUJRd250RHo4VXdIWmhnYnRMTzhucDNtSHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzAxMjI1CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjE2CmFFZlBWa25ZUFhIYktzcS9DbmJvNGVoMlpNdnV4Y1d0cE5selZVREl2L3Z5aXIySzJJUTJHNFEyTjBpdUtXWEFnanRxMTJjTE8wKytNVTZTV2ZXZURBPT0K",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.16/Vapor.Game.Launcher_15.0.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjNsdmtYcW9keDNkQnNXVVlza1R5d0hXMlJPUmJaM3VadkJqSmNQcEJhOE5TNjlURVZoUUoyRXJEUDh4OGlrRWg1VnUrNUE2Ulp5dGRya01oeGtNb1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ4Mzg0CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjE3Ckt4QUY1U3NSR2RJZlV3d1krdFZ4RkJSbVpiWDN0a1diNVF5RkxqYm9ZbjJpVW9lcjNocXpsd2dXUDg0MmUzZ2Q4eWpQc1NneEJQZ2x6QkRMSURqd0FRPT0K",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.17/Vapor.Game.Launcher_15.0.17_x64-setup.exe"
     }
   }
 }
