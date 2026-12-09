@@ -1,11 +1,11 @@
 {
-  "version": "15.0.20",
-  "notes": "# Vapor Game Launcher 15.0.20\n\n- Os nove Atalhos do Vapor aparecem numa segunda fileira ao passar o mouse ou chegar ao botão com o controle.\n- A seção YouTube do Vapor incorpora o player no launcher e permite alternar entre o modo expandido e o mini player.\n- Transmitir tela está disponível na seção YouTube, no mini player e nos aplicativos incorporados em tela cheia.",
-  "pub_date": "2026-12-09T00:57:18.182Z",
+  "version": "15.0.21",
+  "notes": "# Vapor Game Launcher 15.0.21\n\n- O YouTube do Vapor exibe uma barra com o progresso real do download no primeiro acesso.\n- Ajustada a renderização da janela incorporada para corrigir a tela preta após carregar o player.\n- Se a janela não aparecer, a seção mostra uma mensagem e permite tentar novamente.",
+  "pub_date": "2026-12-09T01:44:58.136Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2Yi9PTWc3S3FNVVBvdTVabWFoZGUzTmQwdngzU3Y4Ykk4bFdBNDRpR0FsVGcvV1p1L05tcjdNUzF4aWxmaWJxU05MT2JMY1BuTUFRRTdCVHYySVlpOXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Nzc3ODIwCWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjIwCm1RSGNKL3ZtS2RkMGlvRktaRTJSUDFXZTllYis4L0xFNWgvNi9tMDI1WWk4L0hiWnIzZlcyb0xkbWNoVThIQzdJdk1qRG5waXVsampXa1QxbGZBTkR3PT0K",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.20/Vapor.Game.Launcher_15.0.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjVsMHEyN1cxVi9sSFN3VFZKcnoyWHhiY1JSWkRZaGJaZ3AyUzRVQ3d1VEE5VkJiT29CNTBoMVlUS3pVRmJtTkJHNThOZGdBL0NOenJmQnJTVjQ1OUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzgwNjgwCWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjIxCnFPb0JpWTlPak5BZG56TnQ4RWhmSkFucS94NnROcEJOeDVzdlUrZ01YcEgxV2N3UWlVZDBpL09GSGt5VC9UdzhJQ1dsVEVVWTNUcU1OR3NXOEc1eUFnPT0K",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.21/Vapor.Game.Launcher_15.0.21_x64-setup.exe"
     }
   }
 }
