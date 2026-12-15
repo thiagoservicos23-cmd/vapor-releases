@@ -1,11 +1,11 @@
 {
-  "version": "15.0.26",
-  "notes": "O GTA VI ganhou os botões Baixar jogo e Baixar port no Início, arte do SteamGridDB e uma ficha centralizada com destaque dourado no Catálogo. A lista de ports mostra os que atingiram pelo menos 70% no PortWatch VI e ordena pela maior porcentagem. Removido o anúncio de GTA IV em preparação do Início. Esta versão inclui o catálogo do Vapor sem a seção experimental da AnkerGames.",
-  "pub_date": "2026-12-15T17:02:15.637Z",
+  "version": "15.0.27",
+  "notes": "Corrigida a abertura de uma janela do CMD ao iniciar o Vapor Game Launcher no Windows.",
+  "pub_date": "2026-12-15T21:34:12.633Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjJCQzhoNUdTdHZFdVFLQ0RNUlhRZlFkTWtNVmo4QXJLSmI0NHF5QUxwZW9rUWtxNWFLWEpKN3huM1F3NHV2UGIyNXJWbzZIV01tWjNKaVhTYmlpYUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzU0MTIwCWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjI2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjI2ClpGNGJCaDF2Z0tzb3FCdDhjR1pSWVhTNlRvWjl5aXhhMjExZXhQT0FBMHkyNVFpUnNqVmVwWFFnUnEvWGZtZHRLOWNET2tLNTRlL1ZBNWVINkd1Z0RBPT0K",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.26/Vapor.Game.Launcher_15.0.26_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YnlINnBDTG1nS3hycGV6NGUwQ2dPL2xxZlFmcS9rdmxVRzRuMHVWZDlzYkZlaStPSW9aNkc1TlVrbXcwM1pOanJRTm0wQUs0OHk1VEtjcmtYUTNRbmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzcwNDQ2CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjI3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjI3CndJNHNIajN1QlNNVVRUZWlLWDRNN1k0U3d0Zy9uNjlMNkI5WW5lYllheGV3a2pCSjljOHVJVTJHY3FEdlNaTFlJQlk3UnB2SWpTSzVkaWUxZWZnVkNBPT0K",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.27/Vapor.Game.Launcher_15.0.27_x64-setup.exe"
     }
   }
 }
