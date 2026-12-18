@@ -1,11 +1,11 @@
 {
-  "version": "15.0.28",
-  "notes": "O botão Baixar jogo do GTA VI usa a entrada do catálogo público do Vapor quando o catálogo licenciado não oferece uma opção disponível. O acesso aos downloads continua sujeito à licença do launcher.",
-  "pub_date": "2026-12-15T23:02:11.504Z",
+  "version": "16.0.0",
+  "notes": "# Vapor 16.0\r\n\r\n- Downloads multipartes: retentativas, retomada pela parte escolhida e tratamento de gravacao lenta em HD.\r\n- GTA VI: ficha centralizada e apresentacao na Home com capas e banners SteamGridDB.\r\n- Acesso ao GTA VI exclusivo para assinaturas ativas.",
+  "pub_date": "2026-12-18T10:28:22.317Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YnorYXBqb204cmRFM3Zra004KzlPU2hGdHVSNG55UXlaWEJtVE42andiNjlXNG81ZUM1bFZxd0RZc3lMWjhBQmNBanQ0VWxrQ2JUQStXZGhidTVDZGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzc0MzM1CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNS4wLjI4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNS4wLjI4CkljcStpeUwvZVVxNlNUdHN0blZmV2M5VGQ1Tjk5bTBFZis0MXBQL3NMS3NUS3JzbThJOGU4UDZ2UXhJZFBWQkRKNHU1ZXRTZ3ZqNm16MVpkaVhIUEJnPT0K",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v15.0.28/Vapor.Game.Launcher_15.0.28_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YnhMdy9Fd1VvNXhDQTlYLy9JN3dqUlg1dzZxL2dscldaczJieVZUeU01cFhiTWhaVHRkOEZBVkJjOW14emJQSGZxMEppbDA5Q1M2bW45THRBakQ1cWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTg5Njg2CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNi4wLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjE2LjAuMApNS3o0Rzh0b1hWS3FrRWJRdFJYMkF1RjdVRkVVKzBicm5Ob3padzU2cm94V1VnckIwS1VvOHVVMVYxSFhLZDE5UHg1elNCUzc0bTBoUy9OdnA4ZDJBUT09Cg==",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v16.0.0/Vapor.Game.Launcher_16.0.0_x64-setup.exe"
     }
   }
 }
