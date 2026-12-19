@@ -1,11 +1,11 @@
 {
-  "version": "16.0.2",
-  "notes": "# Vapor Game Launcher v16.0.2\n\n- Velocidade de download apresentada em Mbps no painel, gráfico, Ports Nativos e consoles Retrô, convertida da medição real.\n- Removido o aviso antigo de download em preparação da tela inicial.",
-  "pub_date": "2026-12-18T11:55:24.220Z",
+  "version": "16.0.3",
+  "notes": "# Vapor Game Launcher v16.0.3\n\n- Corrigida a retomada do GTA VI no R2 após erros de conexão, preservando os bytes já gravados quando a origem ignora uma requisição de retomada.\n- A conferência dos arquivos locais apresenta o progresso recuperado do disco e mantém o destino selecionado ao retomar.\n- Novas tentativas automáticas para falhas temporárias, com verificação SHA-256 dos arquivos concluídos.\r\n- Vapor Mobile passa a distribuir o Fliperama Retrô 2.4, com vinculação da assinatura por código ou QR Code, proteção da credencial e revalidação HTTPS.",
+  "pub_date": "2026-12-19T12:02:25.753Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2Yi9wOENlWjFlWmRscnNFK016OTFnK2hTNmprTkRnNko0SXY5Ym5wd2VKbzhueDVMcDdiVTJFdDAzRnFLaFZYQnA1RS9LbWt6Q043OXBWUTF6c1BoQlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTk0OTE2CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNi4wLjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjE2LjAuMgpGa1hsMWYvK0UyQVJpb1pBTkNLbTRraVpVNUdqZjc1SStMVkFEWGZ0bUM1Y2tOQWZtTmJtbUt4QnlWYXplbzFtTHFBQ3NCQVBZZ1VTZkZwQk45MlRDZz09Cg==",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v16.0.2/Vapor.Game.Launcher_16.0.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjFneFZZTlRhUFhCMjNiak4wOTlpTkNpWnNkaE5QanEyUmQzUngrTXo0c3hSOGVZVUJmZWhGdmlZVHNmRUhHK2l3Q2Q4eENXQ2hkbGdROENMMjhHc2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjgxNzQ0CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNi4wLjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjE2LjAuMwpPbWMyalpBNCszd3MvcmxJeDhSVlJ2L3dKZUd5WFBtMzFXSzFWVk1iMGN0OTZrbjJsWmhmYldyUEtoRFliZkVzaDBWOVg0a1RwSi9LdFRTczlNZmxDUT09Cg==",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v16.0.3/Vapor.Game.Launcher_16.0.3_x64-setup.exe"
     }
   }
 }
