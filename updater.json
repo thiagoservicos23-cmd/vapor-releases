@@ -1,11 +1,11 @@
 {
-  "version": "16.0.4",
-  "notes": "# Vapor Game Launcher 16.0.4\n\n- Fechar continua respeitando a opção de minimizar para a bandeja. A reabertura aguarda a sessão anterior concluir os downloads pendentes de gravação.\n- O link e o QR de download levam ao Fliperama Retrô 2.4 para Android.\n- O Cinema atualiza os dados de fontes de anime do FenixFlix 1.3.3 e consulta identificadores adicionais de episódios.",
-  "pub_date": "2026-12-19T12:28:54.787Z",
+  "version": "16.0.5",
+  "notes": "# Vapor Game Launcher 16.0.5\n\nAtualização para Windows x64.\n\n- O botão Fechar continua disponível durante outra ação de janela. Sair aguarda a gravação do motor de downloads mesmo com pedidos repetidos.\n- A segunda abertura identifica as janelas do Vapor por uma propriedade do Windows. O clique esquerdo na bandeja abre a janela.\n- A biblioteca registra instalações simultâneas com substituição atômica do índice. Jogos importados ficam protegidos ao remover o atalho, inclusive em pastas com nome de jogo do Vapor.\n- A fila avisa quando o armazenamento falha e preserva o último registro válido. A biblioteca evita ordenar o mesmo título repetidamente.\n- A TV e o Cinema usam o proxy local com limites de playlist e verificação de destinos. Endereços de rede privada, destinos locais e alguns redirecionamentos com cabeçalhos privados serão recusados.\n- O Cinema e as capas SteamGridDB usam a sessão do Vapor para consultar metadados, inclusive durante o teste gratuito. O servidor Vapor recebe pesquisas, identificadores e títulos necessários à consulta. As chaves dos provedores ficam fora do instalador.\n- Quem já usa uma credencial pessoal Vapor/TMDB no Windows ou uma chave própria do SteamGridDB continua consultando o respectivo provedor diretamente. Se as capas estiverem indisponíveis, o Vapor usa as alternativas da Steam.\n- O Mobile continua usando o APK 2.4 da versão 16.0.4. Pareamento, avanço de episódios e menu de fontes foram mantidos.",
+  "pub_date": "2026-12-20T15:03:49.051Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjhtR3RSaC83QWxTbGY2bGxjK09zSExMZENmMk1kNitYbnUvNU9Mc3FnWmhZQVhKS2NuUmM4TkpLNjRkWnRWdVlhbFl3endDRTFIeDdPNVZ6elYxbmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjgzMzI3CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNi4wLjRfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjE2LjAuNApGd09kei9TaG44TWRvK2crZGxCa0F6MGpPdW5IVXhmRmZZbmo5QWgzUFFQSGNrSFhGWVBPd1BHM0FXcFc1MzJaTXhJdHljY0NpNVlRUTQvTDUwcm9BUT09Cg==",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v16.0.4/Vapor.Game.Launcher_16.0.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YndTdldJZmJ0WHhkYVdvTnJHUFhKaHlGdU01cStFK0IxdGJWVFlYSURPOE1CYzZSVXhWdFU1aForMnU0dzF3NkNHa1hkRFI1L292SEpCRS9saXRGR3dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Nzc4Mzk4CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNi4wLjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjE2LjAuNQoxMmJ2WE10Qnd3eTZTYjVINVFIbDVXRUJTdnd6RGJnVDlycXZTMHdGb2puNDh1bFYrSXM1aXM4U2Nzd2ZWYzZvTktYUTBaQk80dXFESEpET0pLMXBDdz09Cg==",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v16.0.5/Vapor.Game.Launcher_16.0.5_x64-setup.exe"
     }
   }
 }
