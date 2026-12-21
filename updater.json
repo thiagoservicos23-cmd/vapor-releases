@@ -1,11 +1,11 @@
 {
-  "version": "16.0.7",
-  "notes": "# Vapor Game Launcher 16.0.7\n\n- A geração de Pix aguarda até 65 segundos pela resposta do servidor, inclusive quando a operadora precisa renovar a autenticação.\n- A mensagem de tempo limite orienta quem já recebeu ou pagou um Pix.",
-  "pub_date": "2026-12-21T12:58:20.032Z",
+  "version": "16.0.8",
+  "notes": "# Vapor Game Launcher 16.0.8\n\n- Corrige o contorno branco do Cinema em tela cheia e faz o player ocupar toda a janela. Os controles de reprodução continuam disponíveis.",
+  "pub_date": "2026-12-21T13:40:30.779Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjRGMCtEN3RUM0hYaEd6dmtyNVZhZDgrSUwxa0psZ1RnaWk5V3VJRGMwK1RGMDZ2QkdwaTQzOER3Mi90TnltLzRGTGpGRGlnb09mUUhORjVQUkdBSUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU3ODk4CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNi4wLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjE2LjAuNwplWHZwRGlmSHkzU1pxSVN0dldrNjVWa1k2Qm8wZGpRaEF3MW9UK1A3K2RIQTJYb3JIN2o0aS92UVJFQmdjQkJEdXVqYWRTYWxZZ2dCTHNxRHhRTVJEdz09Cg==",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v16.0.7/Vapor.Game.Launcher_16.0.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2Yi81dDl4cTJLZzBlajV6OVFsNmQzcFBEZVVNcWxWbjAzLzA3L0pndTNJUUZkbkpINFRiQWVJWTRvQUNYNDY0K0xtMEtMSGhSc3ZTWlIvOFgwakRHbkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYwNDI5CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNi4wLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjE2LjAuOApIejY4M3dSUzZqVFB1bWRVY21IaWJXcFk2WWsvQkx0VFhJUCtYL0JLVnM3SSs0LzhrcGZ0cFZvTmpFNkg2cmdqSEswU2MydzA3c3UvY2E3bitabFNCdz09Cg==",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v16.0.8/Vapor.Game.Launcher_16.0.8_x64-setup.exe"
     }
   }
 }
