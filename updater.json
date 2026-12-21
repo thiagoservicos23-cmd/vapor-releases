@@ -1,11 +1,11 @@
 {
-  "version": "16.0.8",
-  "notes": "# Vapor Game Launcher 16.0.8\n\n- Corrige o contorno branco do Cinema em tela cheia e faz o player ocupar toda a janela. Os controles de reprodução continuam disponíveis.",
-  "pub_date": "2026-12-21T13:40:30.779Z",
+  "version": "16.0.9",
+  "notes": "# Vapor Game Launcher 16.0.9\n\n- Assinantes ativos registram um nome de usuário exclusivo e permanente. O nome aparece no perfil e no Vapor Social, e o suporte pode localizar a assinatura por ele.\n- O registro é confirmado no servidor e não pode ser alterado pelas configurações do Vapor.\n- Cancelar a renovação do Pix Automático preserva o período já confirmado como pago até o vencimento.",
+  "pub_date": "2026-12-21T17:45:56.393Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2Yi81dDl4cTJLZzBlajV6OVFsNmQzcFBEZVVNcWxWbjAzLzA3L0pndTNJUUZkbkpINFRiQWVJWTRvQUNYNDY0K0xtMEtMSGhSc3ZTWlIvOFgwakRHbkFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYwNDI5CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNi4wLjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjE2LjAuOApIejY4M3dSUzZqVFB1bWRVY21IaWJXcFk2WWsvQkx0VFhJUCtYL0JLVnM3SSs0LzhrcGZ0cFZvTmpFNkg2cmdqSEswU2MydzA3c3UvY2E3bitabFNCdz09Cg==",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v16.0.8/Vapor.Game.Launcher_16.0.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjdJSkYwb0tnTEhXOWt0MkxnUnV0WnZnRC9WVXREUGFIQ1Y4b2N1U29MbE55VjAxd2VLdWVXcEN4R29xaDRCczAwNEpnNjZaVHRGQVZkMC9NRlN0ekFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODc1MTU0CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNi4wLjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjE2LjAuOQpCZWN0cDBmNzk0UkNyM0U5QjJGcnJROXhrZ1RETUVOUnk2V3lzMHJRY0x0OHdCRHRUS0VDemZOa2VxejFIK3hBR21sVE1nUng4WUZSaE9WaWxLMW1BQT09Cg==",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v16.0.9/Vapor.Game.Launcher_16.0.9_x64-setup.exe"
     }
   }
 }
