@@ -1,11 +1,11 @@
 {
-  "version": "16.0.10",
-  "notes": "# Vapor Game Launcher v16.0.10\n\n- GTA VI: nova tentativa automática em conexão única quando um arquivo falha na validação SHA-256.\n- Pix: recuperação de pagamentos pendentes após reiniciar o aplicativo.\n- Licença: melhorias na confirmação de pagamentos, persistência local e atualização do estado de assinatura.",
-  "pub_date": "2026-12-24T01:48:28.462Z",
+  "version": "16.0.11",
+  "notes": "# Vapor Game Launcher v16.0.11\n\n- O Início ganhou um painel de boas-vindas com jogos recentes, espaço livre e atalhos para a Biblioteca e a Central Vapor.\n- As capas mostram o progresso dos downloads. A ficha do jogo destaca a arte, os vídeos e as ações principais.\n- No Cinema, a capa selecionada se expande e a sinopse aparece abaixo da fileira.\n- Configurações agora tem categorias laterais em telas largas e navegação horizontal em janelas menores.\n- O botão de três pontos no topo reúne Transmitir tela, Tela Cheia, Notificações, Vapor Mobile, Comunidade e Chat e Aumentar o Timer.",
+  "pub_date": "2026-12-26T19:29:08.716Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjR0cG03UXBBZnhSZnR5TitlME1NZTYwSi9FYWx4TWJ2ajZQMWNuS0hvdUViVFBLcitRN3lhakhVS09pMURsRjErT0syUWxXeEh0NnEvL1NnVzZPVkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDc2OTA2CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNi4wLjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNi4wLjEwCm1hUmNEa0o0UktjN1ZkWlJNS2t2akk2QWFNRU1HN09WemhtcytGQ1g5dlpSTE9DMWMwQ3lQRlg4K244ZGdyZTMwREREeUJGWXR4dFQ2Z1JZVFFiekN3PT0K",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v16.0.10/Vapor.Game.Launcher_16.0.10_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YnlPeEI1amhXcXNOSWtQUGk1enJXYzd4RW9BTXZVbDMwZ05GMzlZM2lGOXp3ZkN0L0dXbVltZDZYTzBRMjJYWHdpVCtZMmVLY1N0R2NSMjNiVGszakFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzEzMzM4CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNi4wLjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNi4wLjExClltaWtRWTI2ZUQxRHU3Y3Q2Q0ZMZGFiY3Zlekl3WlN6R3ZKZWRaSUExMmk1THg3UDJVUFNISVZObmNjWFdody9vNFMyWWpaZ3F0aFZoYkNvQThSNEFRPT0K",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v16.0.11/Vapor.Game.Launcher_16.0.11_x64-setup.exe"
     }
   }
 }
