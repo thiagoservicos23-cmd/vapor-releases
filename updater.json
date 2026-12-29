@@ -1,11 +1,11 @@
 {
-  "version": "16.0.12",
-  "notes": "# Vapor Game Launcher v16.0.12\n\n- O Cinema voltou a reconhecer transmissões HLS em links sem extensão e tenta outro provedor quando a reprodução falha.\n- A Vapor TV atualiza a grade de várias fontes e tenta outra transmissão do mesmo canal quando a primeira falha.\n- Atualizamos fontes do Stremio e de legendas. A disponibilidade das transmissões depende de cada provedor.",
-  "pub_date": "2026-12-28T22:50:58.372Z",
+  "version": "16.0.13",
+  "notes": "# Vapor Game Launcher 16.0.13\n\n- O Vapor Streaming prioriza a primeira fonte 4K disponível. Você pode mudar a qualidade no menu Fontes Vapor Games.\n- Atualizamos os catálogos brasileiros e a busca de legendas em português. Para animes, o Vapor também procura o mesmo episódio em edições dubladas e legendadas.\n- O player troca de fonte quando detecta uma recusa de acesso e ignora avisos de cadastro apresentados como vídeo.\n- A Vapor TV mostra a grade salva enquanto busca atualizações e consulta até duas fontes de canal em paralelo.\n- Se a conexão com o servidor de licença cair, o catálogo de jogos tenta se reconectar uma vez antes de avisar.",
+  "pub_date": "2026-12-29T17:04:30.292Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2Ynhoalc0QnJoNmVvQmhyZVRCa3BsVm9zbTNNNE5SWS9mVHJOaGQ3K3dTaEpyZFNBRW1KRFRUbEl3ZVpDV2NWUEMyaEEwK1lFeVRkcXl2Z1FwRzVicEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDk4MjM4CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNi4wLjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNi4wLjEyCmlWOTJrQTYwUjRPZGdCa0VrUkVOQjAzZnZnSUxqQ3lNb3lmbCs3YS9vdmdyMDh6ZHVTOURqLzVWTC8xQXZhODFUaVVFcDA1U2t4aWlTTm5mR2s4MEFnPT0K",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v16.0.12/Vapor.Game.Launcher_16.0.12_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjlKMnQ3eWYyNytwSHp2U3cvZzNnR2paWWRxcnpDU2FZU0pxWkxEQkxNcFAzQlIrOTArTTBVRjJySVliQXdPYnZuS0tDcnZOMnNpVjZqQTFkLzlYYkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTYzODY4CWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNi4wLjEzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNi4wLjEzCjE4SDFndUswZWtDQWkwcUhEUllLK2NkdGRVR3Z6a0xMeHk2SnlnMWFjUXJTVFlLYm1QT3RVcHc0ZDduQldPMmcwSTlaRngrUEZ3UHJZWjBLd1V6aEJnPT0K",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v16.0.13/Vapor.Game.Launcher_16.0.13_x64-setup.exe"
     }
   }
 }
