@@ -1,11 +1,11 @@
 {
-  "version": "16.0.15",
-  "notes": "# Vapor 16.0.15\n\n- Episódios na lateral, busca por episódio e escolha de fonte antes de assistir.\n- Vapor Player com arte e logotipo no carregamento, barra de progresso, pausa, volume e botão de próximo episódio.\n- Prateleiras de FênixFlix e AnimesFHD junto ao Cinemeta. Novas fontes compatíveis de Streaming e King Cine na TV.\n- Presente Android disponível também para administradores ativos e validados.\r\n- Grade de TV com canais exclusivos e opções numeradas nas transmissões repetidas. Cabeçalho e controles simplificados.",
-  "pub_date": "2026-12-30T10:33:46.035Z",
+  "version": "16.0.16",
+  "notes": "# Vapor Game Launcher 16.0.16\n\n- O Streaming usa a área inteira da tela em reprodução, preservando a proporção do vídeo.\n- A barra e os botões somem após alguns segundos. Os controles voltam com o mouse, o teclado ou o controle, e ficam visíveis durante a pausa ou com um menu aberto.",
+  "pub_date": "2027-01-01T17:21:14.734Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YnlyOWdFbDRYSWFBRWM2RVVmbmJiaXlKenRUVXFweEpLdjJwUjV4UjI4VGhDYkVZNEJhK1pGOEpDeHVBY3hIcWpCaEZvN2VhTFh2VWQzNUZjakZ6NUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI2ODExCWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNi4wLjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNi4wLjE1CjI1cWc0L3ZrLy94V2JZc3ZoOVFXYnRBUFhVQ2VGcVE4bUFjWitDRGNlY3Jaa3dLTGk3V3lINmtsdnJDM3A2WFFNZDRlUmphZkdvczcxR1J4YUhTcEFBPT0K",
-      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v16.0.15/Vapor.Game.Launcher_16.0.15_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRYThZcjlROHp2YjFSbE5wYlJDTnl5WWsvS0RLZDA4WXhkR0gxcVY1bldUSFB1RTdJeE5GLzVBak83anpVOVc2QWZGY0wzNXBaTXJlT2VDczRFSlVienN4S3RjT0tvSmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI0MDczCWZpbGU6VmFwb3IgR2FtZSBMYXVuY2hlcl8xNi4wLjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxNi4wLjE2CmlWSm5vaHI0ZTYza2FqUXE4MXF0SVY2TThZZDk2WGlHMDAvR2p3R2dCOE1LRUhsekJydDZNUHJGRDhpZDZWcjRkRmZlRURXaXpUcURlZHg0cjB1ckR3PT0K",
+      "url": "https://github.com/thiagoservicos23-cmd/vapor-releases/releases/download/v16.0.16/Vapor.Game.Launcher_16.0.16_x64-setup.exe"
     }
   }
 }
